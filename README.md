@@ -55,6 +55,26 @@ naruto-app/
 
 ## 🔧 セットアップ手順
 
+### 0. React プロジェクトの作成（新規作成の場合）
+
+既存のプロジェクトをクローンする場合は、この手順をスキップしてください。
+
+新規にプロジェクトを作成する場合は、以下のいずれかの方法でセットアップできます：
+
+#### Create React App を使用する場合
+
+```bash
+npx create-react-app naruto-app
+cd naruto-app
+```
+
+#### Vite を使用する場合（推奨：より高速）
+
+```bash
+npm create vite@latest naruto-app
+cd naruto-app
+```
+
 ### 1. リポジトリのクローン
 
 ```bash
@@ -72,9 +92,20 @@ npm install
 yarn install
 ```
 
+#### ライブラリのインストール
+
+HTTP 通信に必要な axios をインストールします：
+
+```bash
+yarn add axios
+# または
+npm install axios
+```
+
 #### バックエンド（API）
 
 ```bash
+https://github.com/kurushiba/naruto-api
 cd naruto-api
 npm install
 cd ..
